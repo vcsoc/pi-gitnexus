@@ -6,6 +6,8 @@ Shareable pi package for GitNexus-powered code intelligence workflows.
 
 - prompts for common GitNexus tasks
 - a `gitnexus` skill with bundled reference guidance
+- a `gitnexus-mcp` extension that registers GitNexus tools in pi
+- `/gitnexus:status` and `/gitnexus:analyze` helper commands
 - reusable GitNexus instructions for semantic exploration and safe impact analysis
 
 ## Install
@@ -38,7 +40,13 @@ pi -e npm:@vcsoc/pi-gitnexus
 
 - `/skill:gitnexus`
 
+## Commands
+
+- `/gitnexus:status`
+- `/gitnexus:analyze`
+
 ## Notes
 
 The skill reads bundled guidance from `docs/gitnexus.md`.
-This package helps standardize GitNexus usage across repos, but users still need an indexed repository for the graph-backed tools to work.
+The extension registers GitNexus tools and starts an MCP-backed GitNexus bridge when possible.
+This package helps standardize GitNexus usage across repos, but users still need GitNexus installed and an indexed repository for the graph-backed tools to work.
