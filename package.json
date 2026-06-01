@@ -1,0 +1,14 @@
+{
+  "name": "@vcsoc/pi-gitnexus",
+  "version": "0.1.0",
+  "description": "Shareable pi package with GitNexus guidance, prompts, and a skill for semantic code graph workflows.",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "pi": {
+    "prompts": ["./prompts"],
+    "skills": ["./skills"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
